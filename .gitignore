@@ -1,0 +1,45 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Frontend build/cache output
+dist/
+frontend/dist/
+*.tsbuildinfo
+.vite/
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Runtime logs
+*.log
+server.out.log
+server.err.log
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Local editor/tool state
+.vscode/
+.idea/
+.agents/
+.codex/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary generated files
+*.tmp
+*.bak
+*.swp
+data/maps/*.tmp

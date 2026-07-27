@@ -1,0 +1,20 @@
+html,
+body,
+#app {
+  margin: 0;
+  min-height: 100vh;
+}
+
+body {
+  font-family:
+    Inter,
+    "Microsoft YaHei",
+    "PingFang SC",
+    Arial,
+    sans-serif;
+  color: #1f2d3d;
+}
+
+* {
+  box-sizing: border-box;
+}
